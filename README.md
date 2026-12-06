@@ -37,7 +37,7 @@ The spreadsheet includes formulas to calculate:
 4. Make sure the portfolio weights add up to 100% for a fully invested portfolio.
 
 ## Project File
-- `პორტფელის რისკი და სარგებელი.xlsx` — Excel portfolio risk and expected return calculator.
+- `პორტფელის რისკი და სარგებელი.xlsx`  Excel portfolio risk and expected return calculator.
 
 ## Disclaimer
 This workbook is an educational financial modeling project. The example inputs are illustrative and are not investment advice or a recommendation to buy or sell any security.
